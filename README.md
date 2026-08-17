@@ -1,3 +1,5 @@
+
+
 # ImGuiColorTextEdit
 Syntax highlighting text editor for ImGui
 
@@ -16,7 +18,7 @@ The code is (still) work in progress, please report if you find any issues.
  - undo/redo
  - UTF-8 support
  - works with both fixed and variable-width fonts
- - extensible syntax highlighting for multiple languages
+ - extensible syntax highlighting for multiple languages (C, C++, HLSL, GLSL, SPIRV, SQL, AngelScript, and Lua)
  - identifier declarations: a small piece of description can be associated with an identifier. The editor displays it in a tooltip when the mouse cursor is hovered over the identifier
  - error markers: the user can specify a list of error messages together the line of occurence, the editor will highligh the lines with red backround and display error message in a tooltip when the mouse cursor is hovered over the line
  - large files: there is no explicit limit set on file size or number of lines (below 2GB, performance is not affected when large files are loaded (except syntax coloring, see below)
